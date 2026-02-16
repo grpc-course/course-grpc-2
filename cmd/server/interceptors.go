@@ -7,7 +7,7 @@ import (
 
 	"google.golang.org/grpc"
 
-	"github.com/easyp-tech/grpc-cource-2/pkg/auth"
+	"github.com/easyp-tech/grpc-cource/pkg/auth"
 )
 
 func interceptorStat(

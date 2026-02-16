@@ -8,7 +8,7 @@ import (
 	"google.golang.org/grpc/codes"
 	"google.golang.org/grpc/status"
 
-	pb "github.com/easyp-tech/grpc-cource-2/pkg/api/notes/v1"
+	pb "github.com/easyp-tech/grpc-cource/pkg/api/notes/v1"
 )
 
 func (s *server) CreateNote(ctx context.Context, req *pb.NoteCreateRequest) (*pb.NoteCreateResponse, error) {

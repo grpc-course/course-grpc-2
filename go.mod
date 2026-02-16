@@ -1,4 +1,4 @@
-module github.com/easyp-tech/grpc-cource-2
+module github.com/easyp-tech/grpc-cource
 
 go 1.24.0
 

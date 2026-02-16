@@ -2,7 +2,7 @@ syntax = "proto3";
 
 package api.notes.v1;
 
-option go_package = "github.com/easyp-tech/grpc-cource-2/pkg/api/notes/v1";
+option go_package = "github.com/easyp-tech/grpc-cource/pkg/api/notes/v1";
 
 import "api/notes/v1/messages.proto";
 

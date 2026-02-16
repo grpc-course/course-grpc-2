@@ -13,8 +13,8 @@ import (
 	"google.golang.org/grpc/keepalive"
 	"google.golang.org/grpc/status"
 
-	pb "github.com/easyp-tech/grpc-cource-2/pkg/api/notes/v1"
-	"github.com/easyp-tech/grpc-cource-2/pkg/auth"
+	pb "github.com/easyp-tech/grpc-cource/pkg/api/notes/v1"
+	"github.com/easyp-tech/grpc-cource/pkg/auth"
 )
 
 const (

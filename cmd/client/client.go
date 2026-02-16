@@ -9,8 +9,8 @@ import (
 	"google.golang.org/grpc/credentials/insecure"
 	"google.golang.org/grpc/metadata"
 
-	pb "github.com/easyp-tech/grpc-cource-2/pkg/api/notes/v1"
-	"github.com/easyp-tech/grpc-cource-2/pkg/auth"
+	pb "github.com/easyp-tech/grpc-cource/pkg/api/notes/v1"
+	"github.com/easyp-tech/grpc-cource/pkg/auth"
 )
 
 func main() {
