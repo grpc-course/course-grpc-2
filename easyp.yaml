@@ -2,7 +2,7 @@ version: v1alpha
 breaking:
   ignore:
     - some_dir
-  against_git_ref: master
+  against_git_ref: for_root
 
 lint:
   use:
