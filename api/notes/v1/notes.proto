@@ -4,7 +4,7 @@ package api.notes.v1;
 
 option go_package = "github.com/easyp-tech/grpc-cource/pkg/api/notes/v1";
 
-import "notes/v1/messages.proto";
+import "api/notes/v1/messages.proto";
 
 service NoteAPI {
   rpc GetNote(NoteRequest) returns(NoteResponse) {}
