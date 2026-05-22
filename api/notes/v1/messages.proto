@@ -36,4 +36,4 @@ message NoteCreateRequest {
 
 };
 
-message NoteCreateResponse {};
+

@@ -3,6 +3,8 @@ breaking:
   ignore:
     - some_dir
   against_git_ref: for_root
+  use:
+    - FILES_CHECK
 
 lint:
   use:
