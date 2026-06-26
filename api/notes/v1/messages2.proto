@@ -6,3 +6,9 @@ package api.notes.v1;
 option go_package = "github.com/easyp-tech/grpc-cource/pkg/api/notes/v1";
 
 message NoteCreateResponse {};
+
+message NoteResponse {
+  //  google.type.DateTime created_at = 1;
+  string id = 2;
+//  string text = 3;
+};
